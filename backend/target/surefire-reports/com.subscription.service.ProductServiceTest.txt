@@ -1,0 +1,22 @@
+-------------------------------------------------------------------------------
+Test set: com.subscription.service.ProductServiceTest
+-------------------------------------------------------------------------------
+Tests run: 12, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.170 s <<< FAILURE! -- in com.subscription.service.ProductServiceTest
+com.subscription.service.ProductServiceTest.trackUserBehavior_productNotFound_throwsException -- Time elapsed: 0.014 s <<< FAILURE!
+java.lang.AssertionError: 
+
+Expecting code to raise a throwable.
+	at com.subscription.service.ProductServiceTest.trackUserBehavior_productNotFound_throwsException(ProductServiceTest.java:193)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+com.subscription.service.ProductServiceTest.trackUserBehavior_userNotFound_throwsException -- Time elapsed: 0.004 s <<< FAILURE!
+java.lang.AssertionError: 
+
+Expecting code to raise a throwable.
+	at com.subscription.service.ProductServiceTest.trackUserBehavior_userNotFound_throwsException(ProductServiceTest.java:183)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+

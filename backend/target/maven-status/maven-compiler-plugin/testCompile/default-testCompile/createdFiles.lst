@@ -1,0 +1,7 @@
+com\subscription\service\OrderServiceTest.class
+com\subscription\service\CartServiceTest.class
+com\subscription\service\SubscriptionServiceTest.class
+com\subscription\service\ProductServiceTest.class
+com\subscription\SubscriptionApplicationTests.class
+com\subscription\service\AuthServiceTest.class
+com\subscription\service\PaymentServiceTest.class

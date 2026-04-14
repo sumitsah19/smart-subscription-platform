@@ -1,0 +1,53 @@
+-------------------------------------------------------------------------------
+Test set: com.subscription.service.CartServiceTest
+-------------------------------------------------------------------------------
+Tests run: 19, Failures: 0, Errors: 4, Skipped: 0, Time elapsed: 0.959 s <<< FAILURE! -- in com.subscription.service.CartServiceTest
+com.subscription.service.CartServiceTest.buyNow_nullDeliveryAddress_usesUserAddress -- Time elapsed: 0.034 s <<< ERROR!
+java.lang.NullPointerException: payment id missing
+	at java.base/java.util.Objects.requireNonNull(Objects.java:259)
+	at com.subscription.service.CartService.buyNow(CartService.java:296)
+	at com.subscription.service.CartServiceTest.buyNow_nullDeliveryAddress_usesUserAddress(CartServiceTest.java:338)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+com.subscription.service.CartServiceTest.checkoutCart_success -- Time elapsed: 0.018 s <<< ERROR!
+java.lang.NullPointerException: payment id missing
+	at java.base/java.util.Objects.requireNonNull(Objects.java:259)
+	at com.subscription.service.CartService.lambda$16(CartService.java:405)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+	at com.subscription.service.CartService.checkoutCart(CartService.java:420)
+	at com.subscription.service.CartServiceTest.checkoutCart_success(CartServiceTest.java:368)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+com.subscription.service.CartServiceTest.getCart_noCart_createsNewEmptyCart -- Time elapsed: 0.023 s <<< ERROR!
+org.mockito.exceptions.misusing.UnnecessaryStubbingException: 
+
+Unnecessary stubbings detected.
+Clean & maintainable test code requires zero unnecessary code.
+Following stubbings are unnecessary (click to navigate to relevant line of code):
+  1. -> at com.subscription.service.CartServiceTest.getCart_noCart_createsNewEmptyCart(CartServiceTest.java:96)
+Please remove unnecessary stubbings or use 'lenient' strictness. More info: javadoc for UnnecessaryStubbingException class.
+	at org.mockito.junit.jupiter.MockitoExtension.lambda$afterEach$2(MockitoExtension.java:200)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at org.mockito.junit.jupiter.MockitoExtension.afterEach(MockitoExtension.java:198)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+com.subscription.service.CartServiceTest.buyNow_success -- Time elapsed: 0.021 s <<< ERROR!
+java.lang.NullPointerException: payment id missing
+	at java.base/java.util.Objects.requireNonNull(Objects.java:259)
+	at com.subscription.service.CartService.buyNow(CartService.java:296)
+	at com.subscription.service.CartServiceTest.buyNow_success(CartServiceTest.java:281)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
